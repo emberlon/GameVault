@@ -1,0 +1,23 @@
+[
+    {
+        "title": "ARK: Survival Evolved",
+        "platform": "PC",
+        "genre": "Survival",
+        "release_year": 2017,
+        "completed": false
+    },
+    {
+        "title": "Palworld",
+        "platform": "PC",
+        "genre": "Survival",
+        "release_year": 2024,
+        "completed": false
+    },
+    {
+        "title": "No Man's Sky",
+        "platform": "PC",
+        "genre": "Exploration",
+        "release_year": 2016,
+        "completed": false
+    }
+]
