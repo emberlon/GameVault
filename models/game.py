@@ -1,5 +1,3 @@
-"""Game model used by the GameVault collection."""
-
 from dataclasses import dataclass
 
 
