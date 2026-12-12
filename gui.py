@@ -124,9 +124,24 @@ class GameVaultGUI:
         search.pack(side="right", ipady=8)
 
         search.insert(0, "Search games...")
+        search.config(fg="#94A3B8")
+
+        def clear_placeholder(event):
+            if self.search_var.get() == "Search games...":
+                search.delete(0, tk.END)
+        search.config(fg="#FFFFFF")
+
+        def restore_placeholder(event):
+            if not self.search_var.get().strip():
+                search.insert(0, "Search games...")
+        search.config(fg="#94A3B8")
+
+        search.bind("<FocusIn>", clear_placeholder)
+        search.bind("<FocusOut>", restore_placeholder)
+
         self.search_var.trace_add(
-            "write", lambda *args: self.refresh_games()
-        )
+    "write", lambda *args: self.refresh_games()
+)
 
         columns = (
             "title",
