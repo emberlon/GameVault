@@ -1,3 +1,4 @@
+
 [
     {
         "title": "ARK: Survival Evolved",
@@ -15,7 +16,7 @@
     },
     {
         "title": "Grand Theft Auto 6",
-        "platform": "XBox",
+        "platform": "Xbox",
         "genre": "Action",
         "release_year": 2026,
         "completed": false
@@ -24,6 +25,132 @@
         "title": "Palworld",
         "platform": "PC",
         "genre": "Survival",
+        "release_year": 2024,
+        "completed": false
+    },
+    {
+        "title": "Baldur's Gate 3",
+        "platform": "PC",
+        "genre": "RPG",
+        "release_year": 2023,
+        "completed": false
+    },
+    {
+        "title": "Hogwarts Legacy",
+        "platform": "PlayStation",
+        "genre": "Action RPG",
+        "release_year": 2023,
+        "completed": false
+    },
+    {
+        "title": "Monster Hunter Wilds",
+        "platform": "PC",
+        "genre": "Action RPG",
+        "release_year": 2025,
+        "completed": false
+    },
+    {
+        "title": "Resident Evil Requiem",
+        "platform": "PC",
+        "genre": "Survival Horror",
+        "release_year": 2026,
+        "completed": false
+    },
+    {
+        "title": "Black Myth: Wukong",
+        "platform": "PC",
+        "genre": "Action RPG",
+        "release_year": 2024,
+        "completed": false
+    },
+    {
+        "title": "Helldivers 2",
+        "platform": "PC",
+        "genre": "Co-op Shooter",
+        "release_year": 2024,
+        "completed": false
+    },
+    {
+        "title": "Marvel's Wolverine",
+        "platform": "PlayStation 5",
+        "genre": "Action Adventure",
+        "release_year": 2026,
+        "completed": false
+    },
+    {
+        "title": "Ghost of Yotei",
+        "platform": "PlayStation 5",
+        "genre": "Action Adventure",
+        "release_year": 2025,
+        "completed": false
+    },
+    {
+        "title": "Balatro",
+        "platform": "PC",
+        "genre": "Roguelike Deckbuilder",
+        "release_year": 2024,
+        "completed": false
+    },
+    {
+        "title": "Forza Horizon 6",
+        "platform": "Xbox",
+        "genre": "Racing",
+        "release_year": 2026,
+        "completed": false
+    },
+    {
+        "title": "Kingdom Come: Deliverance II",
+        "platform": "PC",
+        "genre": "Action RPG",
+        "release_year": 2025,
+        "completed": false
+    },
+    {
+        "title": "Call of Duty: Black Ops 6",
+        "platform": "Xbox",
+        "genre": "First-Person Shooter",
+        "release_year": 2024,
+        "completed": false
+    },
+    {
+        "title": "Call of Duty: Black Ops 7",
+        "platform": "Xbox",
+        "genre": "First-Person Shooter",
+        "release_year": 2025,
+        "completed": false
+    },
+    {
+        "title": "The Legend of Zelda: Ocarina of Time",
+        "platform": "Nintendo Switch 2",
+        "genre": "Action Adventure",
+        "release_year": 2026,
+        "completed": false
+    },
+    {
+        "title": "Mario Kart World",
+        "platform": "Nintendo Switch 2",
+        "genre": "Racing",
+        "release_year": 2025,
+        "completed": false
+    },
+    {
+        "title": "Pokemon Legends: Z-A",
+        "platform": "Nintendo Switch",
+        "genre": "RPG",
+        "release_year": 2025,
+        "completed": false
+    },
+    {
+        "title": "Donkey Kong Bananza",
+        "platform": "Nintendo Switch 2",
+        "genre": "Platformer",
+        "release_year": 2025,
+        "completed": false
+    },
+    {
+        "title": "Marvel Rivals",
+        "platform": "PC",
+        "genre": "Hero Shooter",
         "release_year": 2024,
         "completed": false
     }
